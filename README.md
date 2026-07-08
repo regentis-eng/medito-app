@@ -136,4 +136,4 @@ For Android APK signing, you need to create a `keystore.properties` file in the 
 - The content available within the Medito app is subject to a custom license. For more information, please refer to [meditofoundation.org/license](https://meditofoundation.org/license).
 - Sometimes we aggregate content from other sources that do not have the same license. This content is generally not published under "Medito." Make sure to respect the original copyright. 
 
-Medito Foundation: [https://meditofoundation.org/](https://meditofoundation.org/).
+Medito Foundation: [https://meditofoundation.org/](https://meditofoundation.org/)
