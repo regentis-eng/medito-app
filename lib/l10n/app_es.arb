@@ -1047,6 +1047,8 @@
   "onboardingExperienceNever": "Nunca lo he intentado",
   "onboardingExperienceALittle": "Un poco, de vez en cuando",
   "onboardingExperienceRegular": "Tengo una práctica regular",
+  "onboardingExperienceSkip": "Saltar",
+
   "onboardingIntentQuestion": "¿Qué esperas obtener de Medito?",
   "onboardingIntentSubtext": "Elige la que más resuene contigo ahora mismo.",
   "onboardingIntentLearn": "Aprender a meditar correctamente",

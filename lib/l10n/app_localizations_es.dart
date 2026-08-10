@@ -1976,6 +1976,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboardingExperienceRegular => 'Tengo una práctica regular';
 
   @override
+  String get onboardingExperienceSkip => 'Saltar';
+
+  @override
   String get onboardingIntentQuestion => '¿Qué esperas obtener de Medito?';
 
   @override

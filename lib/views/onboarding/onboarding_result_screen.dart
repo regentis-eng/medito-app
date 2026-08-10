@@ -34,6 +34,7 @@ extension OnboardingResultStateLabel on OnboardingResultState {
 ///   0 = Never tried it
 ///   1 = A little, here and there
 ///   2 = I have a regular practice
+///   3 = Skip (treated the same as "Never tried it" → state A)
 ///
 /// [intentIndex] — answer to "What are you hoping to get from meditation?"
 ///   0 = Learn how to meditate properly
@@ -43,8 +44,8 @@ OnboardingResultState deriveOnboardingState({
   required int experienceIndex,
   required int intentIndex,
 }) {
-  // State A: never tried OR wants to learn properly
-  if (experienceIndex == 0 || intentIndex == 0) {
+  // State A: never tried, skipped, OR wants to learn properly
+  if (experienceIndex == 0 || experienceIndex == 3 || intentIndex == 0) {
     return OnboardingResultState.stateA;
   }
   // State C: regular practice (regardless of intent)

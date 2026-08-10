@@ -1,5 +1,5 @@
 Unreleased
--
+- You can now skip the "Have you meditated before?" onboarding question
 
 3.6.21
 - Bug fixes and improvements
