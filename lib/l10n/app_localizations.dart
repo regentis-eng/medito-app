@@ -3668,6 +3668,12 @@ abstract class AppLocalizations {
   /// **'I have a regular practice'**
   String get onboardingExperienceRegular;
 
+  /// Option 4 on onboarding screen 1 — user skips the question, treated the same as never meditated
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get onboardingExperienceSkip;
+
   /// Question on onboarding screen 2 — asking about the user's intention
   ///
   /// In en, this message translates to:

@@ -49,7 +49,7 @@ final List<String> _images = [
   }
 
   void _onExperienceSelected(int index) {
-    const answers = ['never_tried', 'a_little', 'regular_practice'];
+    const answers = ['never_tried', 'a_little', 'regular_practice', 'skip'];
     unawaited(
       ref.read(analyticsServiceProvider).logEvent(
         name: AnalyticsEventConstants.onboardingExperienceAnswered,
@@ -129,6 +129,7 @@ final List<String> _images = [
           l10n.onboardingExperienceNever,
           l10n.onboardingExperienceALittle,
           l10n.onboardingExperienceRegular,
+          l10n.onboardingExperienceSkip,
         ],
         stepLabel: l10n.onboardingStep1of3,
         onOptionSelected: _onExperienceSelected,

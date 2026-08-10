@@ -1279,6 +1279,11 @@
   "@onboardingExperienceRegular": {
     "description": "Option 3 on onboarding screen 1 — user has a regular meditation practice"
   },
+  "onboardingExperienceSkip": "Skip",
+  "@onboardingExperienceSkip": {
+    "description": "Option 4 on onboarding screen 1 — user skips the question, treated the same as never meditated"
+  },
+
   "onboardingIntentQuestion": "What are you hoping to get from Medito?",
   "@onboardingIntentQuestion": {
     "description": "Question on onboarding screen 2 — asking about the user's intention"

@@ -1948,6 +1948,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onboardingExperienceRegular => 'I have a regular practice';
 
   @override
+  String get onboardingExperienceSkip => 'Skip';
+
+  @override
   String get onboardingIntentQuestion =>
       'What are you hoping to get from Medito?';
 

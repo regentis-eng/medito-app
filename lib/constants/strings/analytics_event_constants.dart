@@ -249,7 +249,7 @@ class AnalyticsEventConstants {
       'onboarding_question_flow_started';
 
   /// Event logged when the user answers the experience level question
-  /// Parameter: paramAnswer ('never_tried', 'a_little', 'regular_practice')
+  /// Parameter: paramAnswer ('never_tried', 'a_little', 'regular_practice', 'skip')
   static const String onboardingExperienceAnswered =
       'onboarding_experience_answered';
 
